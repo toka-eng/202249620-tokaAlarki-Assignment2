@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toka Alarki | Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <h2 class="logo">Toka Alarki</h2>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button id="themeToggle" class="theme-btn">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- About -->
+    <section id="about" class="section">
+      <h1>Hello, I'm Toka Alarki</h1>
+      <p class="tagline">Junior Software Engineering Student | Future Front-End Developer</p>
+
+      <img
+        src="assets/images/photo.jpeg"
+        alt="Toka Alarki Profile Image"
+        class="profile-img"
+      />
+
+      <p class="about-text">
+        I am a junior Software Engineering student at King Fahd University of Petroleum and Minerals (KFUPM) with a strong foundation in programming and problem-solving.
+        I enjoy building responsive and user-centric web applications using HTML, CSS, and JavaScript.
+        My goal is to design and develop high-quality software products that create meaningful user experiences.
+      </p>
+      <p id="moreText" class="more-text hidden">
+  I am also interested in continuous learning, teamwork, and creating software solutions that are both useful and user-friendly.
+  Through my academic projects, I have improved my technical skills and gained more confidence in front-end development.
+</p>
+
+      <button id="showMoreBtn" class="small-btn">Show More</button>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Programming</h3>
+          <p>Python, Java</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Web Technologies</h3>
+          <p>HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Tools</h3>
+          <p>Microsoft Office (Word, Excel, PowerPoint, Outlook)</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <p>Arabic (Native), English (Fluent)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="java">Java</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="team">Team</button>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card" data-category="java">
+          <img src="assets/images/project.jpeg" alt="Pentomino Puzzle Game" />
+          <h3>Pentomino Puzzle Game</h3>
+          <p>
+            Developed a Pentomino puzzle game using JavaFX, focusing on object-oriented programming and interactive GUI design.
+          </p>
+        </div>
+
+        <div class="project-card" data-category="web team">
+          <img src="assets/images/project2.jpg" alt="Saudi Local Brands Platform" />
+          <h3>Saudi Local Brands Platform</h3>
+          <p>
+            Built a full-stack web application that aggregates Saudi local brands into a single platform as part of a collaborative team project.
+          </p>
+        </div>
+      </div>
+
+      <p id="emptyMessage" class="empty-message">No projects found.</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <h2>Contact Me</h2>
+
+      <form class="contact-form" id="contactForm">
+        <div class="input-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" />
+        </div>
+
+        <div class="input-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" />
+        </div>
+
+        <div class="input-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5"></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+        <p id="formMessage" class="form-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Toka Alarki</p>
+  </footer>
+
+  
+  <button id="backToTopBtn" class="back-to-top">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
